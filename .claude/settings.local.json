@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(Remove-Item -Path \"d:\\\\999\\\\clodinary\\\\views\\\\layout.jade\", \"d:\\\\999\\\\clodinary\\\\views\\\\index.jade\", \"d:\\\\999\\\\clodinary\\\\views\\\\error.jade\", \"d:\\\\999\\\\clodinary\\\\bin\\\\www\" -Force)",
-      "Bash(Remove-Item -Path \"d:\\\\999\\\\clodinary\\\\bin\" -Force)"
-    ]
-  }
-}
